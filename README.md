@@ -11,7 +11,8 @@
 - Deep Learning
 - Computer Vision
 - Multi-modal Learning
-- Vision-Language Model (VLM)
+- Vision-Language Action (VLA)
+- Physical AI
 
 ## 🖥️ Teck Stack
 ### Language 
