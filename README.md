@@ -27,7 +27,7 @@
 
 
 ## 👀 Github Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JinSeong0115&show_icons=true&theme=default)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=JinSeong0115&show_icons=true&theme=default)
 
 ## 🐬 Top Language Card
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JinSeong0115)](https://github.com/anuraghazra/github-readme-stats)
