@@ -31,6 +31,12 @@
 ### Development / Experiment Tools
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/> <img src="https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black"/> <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white"/>
 
+## 📫 Contact
+
+- 🔗 [PAI Lab](https://pailab.cau.ac.kr/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jinseong-kim-aaab49376/)
+- 🎓 [Google Scholar](https://scholar.google.com/citations?user=62FgSY4AAAAJ&hl=ko)
+- 📧 [Email](mailto:alex1131804h@gmail.com)
 
 ## 👀 Github Stats
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=JinSeong0115&show_icons=true&theme=default)
